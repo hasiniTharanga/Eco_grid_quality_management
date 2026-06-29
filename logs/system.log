@@ -1,0 +1,59 @@
+2026-05-25 13:04:31,772 - INFO - Generated IoT data: {'household': 'House-101', 'energy': 1.24}
+2026-05-25 13:04:31,772 - INFO - Publishing event: energy_generated -> {'household': 'House-101', 'energy': 1.24}
+2026-05-25 13:04:31,772 - INFO - Trade created: {'trade_id': 1, 'seller': 'House-101', 'energy': 1.24, 'amount': 0.31}
+2026-05-25 13:04:31,772 - INFO - Publishing event: trade_created -> {'trade_id': 1, 'seller': 'House-101', 'energy': 1.24, 'amount': 0.31}
+2026-05-25 13:04:31,772 - WARNING - Payment failed for trade 1. Retry 1
+2026-05-25 13:04:31,772 - INFO - Payment successful for trade 1
+2026-05-25 13:04:31,772 - INFO - Generated IoT data: {'household': 'House-101', 'energy': 3.49}
+2026-05-25 13:04:31,772 - INFO - Publishing event: energy_generated -> {'household': 'House-101', 'energy': 3.49}
+2026-05-25 13:04:31,772 - INFO - Trade created: {'trade_id': 1, 'seller': 'House-101', 'energy': 3.49, 'amount': 0.87}
+2026-05-25 13:04:31,772 - INFO - Publishing event: trade_created -> {'trade_id': 1, 'seller': 'House-101', 'energy': 3.49, 'amount': 0.87}
+2026-05-25 13:04:31,772 - WARNING - Payment failed for trade 1. Retry 2
+2026-05-25 13:04:31,772 - INFO - Payment successful for trade 1
+2026-05-25 13:04:31,772 - INFO - Generated IoT data: {'household': 'House-101', 'energy': 9.52}
+2026-05-25 13:04:31,772 - INFO - Publishing event: energy_generated -> {'household': 'House-101', 'energy': 9.52}
+2026-05-25 13:04:31,772 - INFO - Trade created: {'trade_id': 1, 'seller': 'House-101', 'energy': 9.52, 'amount': 2.38}
+2026-05-25 13:04:31,772 - INFO - Publishing event: trade_created -> {'trade_id': 1, 'seller': 'House-101', 'energy': 9.52, 'amount': 2.38}
+2026-05-25 13:04:31,772 - INFO - Payment successful for trade 1
+2026-05-25 13:04:31,772 - INFO - Generated IoT data: {'household': 'House-101', 'energy': 9.44}
+2026-05-25 13:04:31,772 - INFO - Publishing event: energy_generated -> {'household': 'House-101', 'energy': 9.44}
+2026-05-25 13:04:31,772 - INFO - Trade created: {'trade_id': 1, 'seller': 'House-101', 'energy': 9.44, 'amount': 2.36}
+2026-05-25 13:04:31,772 - INFO - Publishing event: trade_created -> {'trade_id': 1, 'seller': 'House-101', 'energy': 9.44, 'amount': 2.36}
+2026-05-25 13:04:31,772 - WARNING - Payment failed for trade 1. Retry 3
+2026-05-25 13:04:31,772 - ERROR - Trade 1 moved to Dead Letter Queue
+2026-05-25 13:04:31,772 - ERROR - Event failed: Payment permanently failed
+2026-05-25 13:04:31,777 - INFO - Generated IoT data: {'household': 'House-101', 'energy': 5.97}
+2026-05-25 13:04:31,777 - INFO - Publishing event: energy_generated -> {'household': 'House-101', 'energy': 5.97}
+2026-05-25 13:04:31,777 - INFO - Trade created: {'trade_id': 1, 'seller': 'House-101', 'energy': 5.97, 'amount': 1.49}
+2026-05-25 13:04:31,777 - INFO - Publishing event: trade_created -> {'trade_id': 1, 'seller': 'House-101', 'energy': 5.97, 'amount': 1.49}
+2026-05-25 13:04:31,777 - INFO - Payment successful for trade 1
+2026-05-25 13:06:23,936 - INFO - Generated IoT data: {'household': 'House-101', 'energy': 2.71}
+2026-05-25 13:06:23,936 - INFO - Publishing event: energy_generated -> {'household': 'House-101', 'energy': 2.71}
+2026-05-25 13:06:23,936 - INFO - Trade created: {'trade_id': 1, 'seller': 'House-101', 'energy': 2.71, 'amount': 0.68}
+2026-05-25 13:06:23,936 - INFO - Publishing event: trade_created -> {'trade_id': 1, 'seller': 'House-101', 'energy': 2.71, 'amount': 0.68}
+2026-05-25 13:06:23,936 - INFO - Payment successful for trade 1
+2026-05-25 13:06:23,936 - INFO - Generated IoT data: {'household': 'House-101', 'energy': 6.07}
+2026-05-25 13:06:23,936 - INFO - Publishing event: energy_generated -> {'household': 'House-101', 'energy': 6.07}
+2026-05-25 13:06:23,936 - INFO - Trade created: {'trade_id': 2, 'seller': 'House-101', 'energy': 6.07, 'amount': 1.52}
+2026-05-25 13:06:23,936 - INFO - Publishing event: trade_created -> {'trade_id': 2, 'seller': 'House-101', 'energy': 6.07, 'amount': 1.52}
+2026-05-25 13:06:23,936 - WARNING - Payment failed for trade 2. Retry 1
+2026-05-25 13:06:23,936 - INFO - Payment successful for trade 2
+2026-05-25 13:06:23,936 - INFO - Generated IoT data: {'household': 'House-101', 'energy': 7.19}
+2026-05-25 13:06:23,936 - INFO - Publishing event: energy_generated -> {'household': 'House-101', 'energy': 7.19}
+2026-05-25 13:06:23,936 - INFO - Trade created: {'trade_id': 3, 'seller': 'House-101', 'energy': 7.19, 'amount': 1.8}
+2026-05-25 13:06:23,936 - INFO - Publishing event: trade_created -> {'trade_id': 3, 'seller': 'House-101', 'energy': 7.19, 'amount': 1.8}
+2026-05-25 13:06:23,936 - WARNING - Payment failed for trade 3. Retry 1
+2026-05-25 13:06:23,936 - WARNING - Payment failed for trade 3. Retry 2
+2026-05-25 13:06:23,936 - WARNING - Payment failed for trade 3. Retry 3
+2026-05-25 13:06:23,936 - ERROR - Trade 3 moved to Dead Letter Queue
+2026-05-25 13:06:23,936 - ERROR - Event failed: Payment permanently failed
+2026-05-25 13:06:23,936 - INFO - Generated IoT data: {'household': 'House-101', 'energy': 2.72}
+2026-05-25 13:06:23,936 - INFO - Publishing event: energy_generated -> {'household': 'House-101', 'energy': 2.72}
+2026-05-25 13:06:23,936 - INFO - Trade created: {'trade_id': 4, 'seller': 'House-101', 'energy': 2.72, 'amount': 0.68}
+2026-05-25 13:06:23,936 - INFO - Publishing event: trade_created -> {'trade_id': 4, 'seller': 'House-101', 'energy': 2.72, 'amount': 0.68}
+2026-05-25 13:06:23,936 - INFO - Payment successful for trade 4
+2026-05-25 13:06:23,941 - INFO - Generated IoT data: {'household': 'House-101', 'energy': 5.02}
+2026-05-25 13:06:23,941 - INFO - Publishing event: energy_generated -> {'household': 'House-101', 'energy': 5.02}
+2026-05-25 13:06:23,941 - INFO - Trade created: {'trade_id': 5, 'seller': 'House-101', 'energy': 5.02, 'amount': 1.25}
+2026-05-25 13:06:23,941 - INFO - Publishing event: trade_created -> {'trade_id': 5, 'seller': 'House-101', 'energy': 5.02, 'amount': 1.25}
+2026-05-25 13:06:23,941 - INFO - Payment successful for trade 5
